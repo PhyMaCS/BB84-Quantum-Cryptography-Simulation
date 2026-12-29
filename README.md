@@ -7,7 +7,7 @@ Beginner Qiskit Aer simulation of BB84 QKD and eavesdropper QBER curves in `BB84
 - Used AI mainly as a tutor
 - Learning prototype, not a full QKD or hardware-calibrated implementation
 
-![BB84 QBER simulation](d.png)
+![BB84 QBER simulation](Screenshot_2026-12-29-23-00-29-060_com.android.chrome-edit.jpg)
 
 ## Limitations
 ​
